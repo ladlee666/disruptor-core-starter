@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.fusiontech.disruptor.DisruptorAutoConfiguration,\
+  com.fusiontech.disruptor.RingBufferAutoConfiguration
